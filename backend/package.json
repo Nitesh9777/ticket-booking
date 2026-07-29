@@ -1,0 +1,13 @@
+{
+  "name": "ticket-booking-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.1",
+    "express": "^4.19.0"
+  }
+}
